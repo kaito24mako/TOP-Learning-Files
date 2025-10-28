@@ -38,16 +38,17 @@ img {
 /* max() and min() is best for normal text */
 /* clamp() is best for headings */
 
-/* For styling */
+/* For styling 
 
-translateX()
-rotateX()
-round()
-blur()
-brightness()
-drop-shadow()
-opacity()
-linear-gradient()
-radial-gradient()
+    translateX();
+    rotateX();
+    round();
+    blur();
+    brightness();
+    drop-shadow();
+    opacity();
+    linear-gradient();
+    radial-gradient();
+*/
 
 
