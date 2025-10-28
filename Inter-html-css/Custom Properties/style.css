@@ -1,0 +1,43 @@
+/* Declaring a custom property */
+:root {
+    --box-color: teal;
+    --spacing: 0.66rem;
+    --max-reading-length: 70ch;
+    --my-name: "Kaito";
+    --bg1: url(./img/angles-top-left.svg);
+    --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji";
+}
+p {  
+    background-color: var(--box-color);
+    width: clamp(0.33rem, var(--spacing), 0.99rem);
+    background-image: var(--bg1);
+}
+
+/* Declaring a custom property in the root is common, but can set properties more locally for readability */
+:root {   
+    --main-color: red;
+}
+
+ /* Cascading works too, for different background values in different areas! */
+body {
+  --background: white;
+}
+.sidebar {
+  --background: gray;
+}
+.module {
+  background: var(--background);
+}
+
+/* For dark/light theme that respects user's settings */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --border-btn: 1px solid rgb(220, 220, 220);
+    --color-base-bg: rgb(18, 18, 18);
+    --color-base-text: rgb(240, 240, 240);
+    --color-btn-bg: rgb(36, 36, 36);
+    --theme-name: "dark";
+  }
+}
+
+

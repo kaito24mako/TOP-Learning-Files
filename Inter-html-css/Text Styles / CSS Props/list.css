@@ -1,0 +1,28 @@
+html {   
+  font-size: clamp(1rem, 0.75rem + 1.5vw, 2rem);  /* responsive font size */ 
+  max-inline-size: 66ch;  /* max length of the text */
+}
+
+body {
+    font-style: italic; 
+    letter-spacing: 0.5rem;
+    line-height: 1.5;
+    text-transform: uppercase; 
+    text-shadow: 3px 3px #111111; 
+}
+
+.overflowing {    /* for elipses on overflowing text */ 
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+properties {
+  box-shadow: 10px 5px 5px black;
+  border: 1rem dotted red;
+  outline: 1rem solid black;
+  border-radius: 25% 10%;
+  overflow: auto;
+  opacity: 0.5;
+  text-decoration: underline;
+}

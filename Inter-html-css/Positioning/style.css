@@ -1,0 +1,17 @@
+p:nth-child(1) {
+    position: relative;  /* same as static, but position can be changed using properties */
+    left: 10px;
+}
+
+p:nth-child(2) {
+    position: absolute;  /* doesn't disturb other elements; can be positioned relative to a parent with relative positioning */
+    top: 10px;
+}
+
+p:nth-child(3) {
+    position: fixed;  /* doesn't disturb others and stays fixed during scrolling */
+}
+
+p:nth-child(3) {
+    position: static;  /* becomes fixed (within its parent container) when scrolled past */
+}

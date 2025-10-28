@@ -1,0 +1,53 @@
+/* For responsive design */
+
+:root {
+--header: 3rem;
+--footer: 40px;
+--main: calc(100vh - calc(var(--header) + var(--footer)));
+}
+
+#iconHolder {
+    /* width will be the smallest of the values */
+    /* width will try to be 50% and stay below 300px */
+    /* sets a max size */
+    width: min(50%, 300px); /* width: 50%; max-width: 300px; */
+}
+
+#iconHolder {
+    /* width will be the largest of the values */
+    /* width will try to be 50% and stay above 300px */
+    /* sets a min size */
+    width: max(50%, 300px);  /* width: 50%; min-width: 300px; */
+}
+
+h1 {
+    /* sets a min, ideal, and max value */
+    /* values: smallest / ideal / largest */ 
+    font-size: clamp(1.5rem, 5vw, 3rem);
+    width: clamp(45ch, 50%, 75ch);  /* suggested line length! */
+}
+
+img {
+    /* for responsive images */
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+/* max() and min() is best for normal text */
+/* clamp() is best for headings */
+
+/* For styling */
+
+translateX()
+rotateX()
+round()
+blur()
+brightness()
+drop-shadow()
+opacity()
+linear-gradient()
+radial-gradient()
+
+

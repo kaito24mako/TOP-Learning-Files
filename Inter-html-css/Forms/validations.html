@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Required & min/max length -->
+    <label for="user_password">Password *:</label>
+    <input type="password" id="user_password" name="password" 
+    minlength="5" maxlength="15" required>
+
+    <!-- min/max numbers -->
+    <label for="age">Age:</label>
+    <input type="number" id="age" name="age"
+    min="10" max="50">
+    
+    <!-- Pattern -->
+    <label for="post-code">Post Code:</label>
+    <input type="text" id="zip_code" name="zip_code" 
+    pattern="(\d{5}([\-]\d{4})?)" title="Please enter a valid zip code, example: 65251" placeholder="65251">
+
+    <!-- Styling validations -->
+        input:valid {
+            border-color: green;
+        }
+        input:invalid {
+            border-color: red;
+        } 
+</body>
+</html>

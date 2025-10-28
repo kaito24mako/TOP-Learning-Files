@@ -1,0 +1,97 @@
+/* Combinators */
+
+main div {  /* targets all div children */
+    border: 1px solid black;
+}
+
+main > div {  /* targets only the direct div children */
+    border: 1px solid black;
+}
+
+main > div > div {  /* targets only the div grand-children */
+    border: 1px solid black;
+}
+
+.group1 + div {  /* targets only the next sibling of .group1 */
+    border: 1px solid black;
+}
+
+.group1 ~ div {  /* targets all of the siblings of .group1 */
+    border: 1px solid black;
+}
+
+
+/* User Action Pesudo-classes */
+
+:focus {  /* element selected by the cursor or keyboard */
+    background-color: yellow;
+}
+
+:hover {  /* element selected by hovering */
+    background-color: yellow;
+    transform: translateY(-4px);
+    box-shadow: 0 3px 6px grey;
+    transition: 0.2s ease;
+}
+
+:active {  /* element selected by clicking */
+    background-color: yellow;
+}
+ 
+:link {  /* applies to unvisited links */
+    color: blue;
+}
+
+:visited {  /* applies to visited links */
+    color: purple;
+}
+
+
+/* Structural Pseudo-classes */
+
+:root   /* the top level of your document - html */
+
+:first-child  /* selects the first or last child */
+:second-child
+
+:empty  /* selects elements with no children */
+
+:only-child  /* selects elements with no siblings */
+*:not(:last-child)  /* everything except the last child */
+
+:nth-child(3)  /* selects the 3rd element */
+:nth-child(3n)  /* selects every 3rd element */
+:nth-child(3n + 3)  /* selects every 3rd element, beginning with the 3rd */
+:nth-child(even)  /* selects every even element */
+
+.class p:nth-of-type(1)  /* selects the p child from the class */
+
+
+/* Pseudo-elements - styling parts that aren't elements */
+
+::marker  /* styles <li> bullets or numbers */ 
+
+::first-letter  /* styles the first letter or line of text */
+::first-line
+
+::selection  /* change the highlighting when a user selects text */
+
+::before  /* add extra elements using CSS instead of HTML */ 
+::after {
+    content: '🤓 😄 😎';
+}
+
+
+/* Attribute selectors */
+
+[src]  /* targets all elements with a src attribute */
+
+img[src]  /* targets all img elements with a src attribute */
+
+img[src="puppy.jpg"]  /* targets all img elements with the specific src link */
+
+[src^="aus"]  /* targets all src that start with "aus" */
+
+[src$="aus"]  /* targets all src that end with "aus" */
+
+[src*="aus"]  /* targets all src that contain "aus" */

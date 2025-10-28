@@ -1,0 +1,84 @@
+h1 {
+  margin-top: 0;
+}
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;  /* remove dots */
+}
+form {
+  margin: 0 auto;  /* center */
+  width: 400px;
+  padding: 1em;
+  border: 1px solid #cccccc;
+  border-radius: 1em;
+}
+label span {
+  display: inline-block;
+  text-align: right;
+}
+input,
+fieldset {
+  font: 1em sans-serif;
+  width: 250px;
+  box-sizing: border-box;
+  border: 1px solid #999999;
+}
+input[type="checkbox"],
+input[type="radio"] {
+  width: auto;
+  border: none;
+}
+input:focus {
+  background-color: yellow;
+}
+button {
+  margin-top: 20px;
+}
+label {
+  display: inline-block;  /* puts labels and input boxes on separate lines */
+}
+p label {
+  width: 100%;
+}
+
+/* Custom styling */
+
+select,   /* resets styling of dropdown menu */
+::picker(select) {
+  appearance: base-select;
+}
+
+select {
+  border: 2px solid #dddddd;
+  background: #eeeeee;
+  padding: 10px;
+  transition: 0.4s;
+}
+select:hover,
+select:focus {
+  background: #dddddd;
+  border: 1px solid blue;
+  outline: none;
+}
+select::picker-icon {
+  color: #999999;
+  transition: 0.4s rotate;
+}
+select:open::picker-icon {
+  rotate: 180deg;
+}
+
+::picker(select) {  /* ::picker is all option elements of select */
+  border: none;
+}
+option {
+  display: flex;
+  justify-content: flex-start;
+  gap: 20px;
+
+  border: 2px solid #dddddd;
+  background: #eeeeee;
+  padding: 10px;
+  transition: 0.4s;
+}

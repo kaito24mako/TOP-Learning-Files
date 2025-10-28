@@ -1,0 +1,120 @@
+.container > div {
+    outline: 1px solid blue;
+}
+
+/* General grid properties */
+.container {
+    display: grid;
+
+    grid-template-rows: 50px 50px;
+    grid-template-columns: 50px 50px 50px;
+    /* OR */
+    grid-template: 50px 50px / 50px 50px 50px;
+    /* OR */
+    grid-template: repeat(2, 50px) / repeat(3, 50px);
+
+    /* new elements' grid properties can be defined with this */
+    grid-auto-rows: 50px;
+
+    row-gap: 20px;
+    column-gap: 10px;
+    /* OR */
+    gap: 20px 10px;
+}
+
+/* Positioning */
+#eight {
+    grid-column-start: 2;
+    grid-column-end: 4;
+    /* OR */
+    grid-column: 2 / 4;
+    /* OR (including grid-row) */
+    /* grid-area: 1 / 2 / 3 / 4; */
+}
+
+.container2 {
+    display: grid;
+
+    grid-template: 40px 40px 40px 40px 40px / 40px 40px 40px 40px 40px;
+    /* for each row, what is in every column */
+    grid-template-areas:
+        "living-room living-room living-room living-room living-room"
+        "living-room living-room living-room living-room living-room"
+        "kitchen kitchen bathroom bedroom bedroom"
+        "kitchen kitchen bathroom bedroom bedroom"
+        "closet closet . bedroom bedroom";
+}
+.container2 > div {
+    border: 1px solid;
+    font-size: 50%;
+    text-align: center;
+    background-color: lightblue;
+}
+#living-room {
+    grid-area: living-room;
+}
+#kitchen {
+    grid-area: kitchen;
+}
+#bathroom {
+    grid-area: bathroom;
+}
+#bedroom {
+    grid-area: bedroom;
+}
+#closet {
+    grid-area: closet;
+}
+
+/* Responsive sizing */
+.container3 > div {
+    outline: 1px solid blue;
+}
+.container3 {
+    display: grid;
+
+    /* fr makes grid items fill entire width and height of the grid */
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-columns: repeat(2, 2fr) repeat(3, 1fr);
+}
+
+.container4 > div {
+    outline: 1px solid blue;
+}
+.container4 {
+    display: grid;
+
+    /* sets the min and max height and widths */
+    grid-template-rows: repeat(2, min(200px, 50%));
+    grid-template-columns: repeat(5, max(120px, 10%));
+}
+
+.container5 > div {
+    outline: 1px solid blue;
+}
+.container5 {
+    display: grid;
+
+    /* sets the minimum and maximum size - can use px! */
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-columns: repeat(5, minmax(150px, 200px));
+
+    /* OR */
+
+    /* sets an ideal size too */
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-columns: repeat(5, clamp(150px, 20%, 200px));
+}
+
+.container6 > div {
+    outline: 1px solid blue;
+}
+.container6 {
+    display: grid;
+
+    /* auto-fit fits as many grid elements as possible */
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+
+    /* auto-fill makes the grid items snap down to their min size */
+}

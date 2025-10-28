@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <form action="/path" method="post">
+
+        <!-- Text -->
+        <label for="first_name">First Name:</label>
+        <input type="text" id="first_name" name="first_name" placeholder="Bob...">  
+
+        <!-- Number -->
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age">
+
+        <!-- email -->
+        <label for="user_email">Email Address:</label>
+        <input type="email" id="user_email" name="user_email" placeholder="you@example.com">
+        
+        <!-- Password -->
+        <label for="user_password">Password:</label>
+        <input type="password" id="user_password" name="password">
+        
+        <!-- Date -->
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+
+        <!-- Phone number -->
+         <label for="phone">PHONE NUMBER</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{4}[0-9]{3}[0-9]{3}">
+        
+        <!-- Text area -->
+        <textarea rows="10" cols="20">For a long comment or review</textarea>
+        
+        <!-- Dropdown list (for large lists) -->
+        <select name="Car">
+            <optgroup label="Expensive">
+                <option value="mercedes">Mercedes</option>
+                <option value="tesla" selected>Tesla</option>
+                <option value="bmw">BMW</option>
+            </optgroup>
+            <optgroup label="Cheap">
+                <option value="legion">Legion</option>
+            </optgroup>
+        </select>
+
+        <!-- Radio buttons (for smaller list) -->
+        <h1>Ticket Type</h1>
+        <div>
+            <input type="radio" id="child" name="ticket_type" value="child" checked>
+            <label for="child">Child</label>
+        </div>
+        <div>
+            <input type="radio" id="adult" name="ticket_type" value="adult">
+            <label for="adult">Adult</label>
+        </div>
+        <div>
+            <input type="radio" id="senior" name="ticket_type" value="senior">
+            <label for="senior">Senior</label>
+        </div>
+
+        <!-- Checkboxes (multiple options can be selected)-->
+        <h1>Pizza Toppings</h1>
+        <div>
+            <input type="checkbox" id="sausage" name="topping" value="sausage" checked>
+            <label for="sausage">Sausage</label>
+        </div>
+
+        <div>
+            <input type="checkbox" id="onions" name="topping" value="onions">
+            <label for="onions">Onions</label>
+        </div>
+
+        <div>
+            <input type="checkbox" id="pepperoni" name="topping" value="pepperoni">
+            <label for="pepperoni">Pepperoni</label>
+        </div>
+
+        <!-- Buttons -->
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <button type="button">Generic button</button>
+
+        <!-- Grouping related form elements -->
+        <fieldset>
+            <legend>Name</legend>
+
+            <label for="first_name">First Name</label>
+            <input type="text" id="first_name" name="first_name">
+
+            <label for="last_name">Last Name</label>
+            <input type="text" id="last_name" name="last_name">
+        </fieldset>
+
+    </form>
+
+</body>
+</html>
